@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maruthi-water-proofing.pages.dev/sitemap.xml
